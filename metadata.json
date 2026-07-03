@@ -1,0 +1,6 @@
+{
+  "name": "1RONALDO",
+  "description": "Pre-Execution Validation + Post-Execution Resolution System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
